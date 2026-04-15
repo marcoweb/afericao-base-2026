@@ -1,5 +1,5 @@
 @url = http://localhost:8080
-@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGaWxtZXMgQVBJIiwic3ViIjoiYWRtaW4iLCJleHAiOjE3NzYyODA2ODR9.SfCX_cmbna1R8M3q7Yvz4Qi7cbEvK3IE4UGtuLDX-9M
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGaWxtZXMgQVBJIiwic3ViIjoiYWRtaW4iLCJleHAiOjE3NzYyODIwMTF9.j3wOBvMJmam-Qhd7c0uPn69v58L-bdoFLzjBse11H-c
 
 POST {{url}}/afericoes
 Authorization:  Bearer {{token}}

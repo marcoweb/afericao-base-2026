@@ -29,8 +29,6 @@ public class SecurityConfig {
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers(HttpMethod.POST, "auth").permitAll()
                 .requestMatchers(HttpMethod.GET, "/public").permitAll()
-                .requestMatchers("/swagger-ui/**").permitAll()
-                .requestMatchers("/docs*/**").permitAll()
                 .anyRequest().authenticated())
             .addFilterBefore(securityFilter, UsernamePasswordAuthenticationFilter.class);
         
